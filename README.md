@@ -156,3 +156,7 @@ runtime files:
 python3 tools/package-menu-release.py --core port/dist/hakux.aarch64
 python3 tools/verify-release.py
 ```
+
+## Support
+
+If you'd like to support my work, [donate on Ko-fi](https://ko-fi.com/toastedfrog).
