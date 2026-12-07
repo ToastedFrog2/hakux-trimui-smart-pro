@@ -159,4 +159,4 @@ python3 tools/verify-release.py
 
 ## Support
 
-If you'd like to support my work, [donate on Ko-fi](https://ko-fi.com/toastedfrog).
+❤️ If you'd like to support my work, [donate on Ko-fi](https://ko-fi.com/toastedfrog).
